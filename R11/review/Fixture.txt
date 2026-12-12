@@ -1,0 +1,10 @@
+Locations in mm, bench only. Slip over heads from +X with wrist bare.
+A_keel_02 [-26.   328.   -50.75]
+A_keel_03 [ 73.   233.   -50.75]
+E_elbow_case_05 [ 23.172 152.003  -2.85 ]
+E_elbow_case_01 [-58.451 144.144  -2.85 ]
+F_elbow_03 [-29.563 149.432   8.7  ]
+F_elbow_06 [ -5.717 146.715   8.7  ]
+H_wrist_01 [-90.969 294.732  65.   ]
+H_wrist_04 [-83.075 320.552  65.   ]
+No interference with parked arm. Remove before motion.

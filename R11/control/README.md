@@ -1,0 +1,38 @@
+# Position and force calibration
+
+[Offline functions](precision.py) · [Synthetic tests](../review/Precision.txt) · [Gravity per sample](Gravity.csv) · [Sensitivity](../review/Sensitivity.txt)
+
+This is a calculation and review kit. It has no CAN, PWM, brake or shutter outputs. It contains no measured offsets, safe torque limits, force curves or operating firmware. The test constants are synthetic. Keep this assembly mechanically supported and unpowered. Electrical integration and any later motor tests need a guarded fixture and an independent way to stop and support all moving parts.
+
+## Establish a repeatable reference
+
+1. In the supported **bare arm** pose, put the [clocking bridge](../Print/06_precision/Clocking_bridge.stl) over the eight selected screw heads from +X. See the [installed fixture](../review/jig.png) and the [head coordinates](../review/Fixture.txt), listed in Y, Z, exposed X order. The cutouts allow clearance. Check the offset they introduce with an independent angle or distance reference. Do not use the bridge as a stop or carry handle.
+2. The CAD frame uses X across the body, Y positive rearward and Z up. A, B, C in Gravity.csv are **absolute link angles in degrees** from +Z toward −Y. Joint angles are A, B−A and C−B. The parked values are **163°, −139.5°, +199.5°**. The Python functions accept radians. Preserve the wrist revolution count. The on-screen path is a geometry study. Its speed and interpolation are unsuitable for motor commands.
+3. Record actuator serial, axis, firmware, output-side versus rotor-side units, polarity and raw angle at the fixture in a private calibration record. Confirm the gear conversion exactly once. In a separate readout setup, verify direction and continuity with an independent reference. Use angle_readback only from a known branch and sufficiently frequent samples. A stale reading, power reset, rollover ambiguity, missing ID or swapped motor calls for fresh verification. Remove the bridge before moving anything.
+4. Each rotating plate (06, 08, 09) has a Ø4.15 through-hole for a Ø4 × 2 magnetic target. Retain the target flush on its sensor side with a suitable positive or bonded retention method. A fixed Hall pickup faces it at park. The modeled axial gap is 1.8 mm. Verify the field, polarity, temperature drift and switching distances in both directions, including interference from drive magnets and the phone. The sensor solids reserve space. Sensor choice, attachment, shielding, harness and input diagnostics remain open.
+5. In a controlled qualification setup measure repeated approach error at several poses from each direction. Record independent measurements of actual angle or tip position, load, temperature and approach sign. field_correction adds the measured target-minus-attained bias for that direction within a supplied bound. Reject excessive error. Correct mechanical slop before fitting residual offsets. A constant correction per direction does not model load-dependent flex.
+6. Use point_yz and sensitivity to convert joint residuals to tool displacement. At the open large-hand center the illustrative ±0.10° error corners produced up to 1.65 mm shift. The elevated screen produced 4.49 mm. These values model hypothetical errors and omit mast flex. Test cold, warm and repeated reversals separately. No submillimetre performance is claimed.
+
+## Camera and fingers
+
+Print [Target.svg](Target.svg) on US Letter at actual size. Verify the 100 mm bar and both 120 mm dimensions. Keep the target flat. [Target.csv](Target.csv) places E at the origin. Correct lens distortion with measured intrinsics. For each fixed wrist pose and work plane, use four or more well-spread correspondences with plane_map. Fit the four outer corners first and evaluate the remaining five with image_xy. Record the maximum residual in mm before using all nine points. Changing the camera, focus, work height or wrist pose requires a new mapping or a calibrated 3D transform. The monocular plane fit does not supply depth.
+
+The jaws have separate servo channels. opening gives symmetric mechanical link rotations. Determine horn neutral, pulse range and any reversal from actual samples. Do not infer position from a PWM command. Two pressure pads sense contact, and independent jaw-closed feedback still needs hardware. In Gravity.csv a zero gap request is clamped to a physical 3 mm by the model.
+
+Calibrate each sensor with its own pad and button on a fixture against a known force gauge. Supply increasing ADC-to-newton pairs, starting at zero force, with at least three points covering the threshold. Repeat at the edges and look for dead zones, overload, open or short readings, hysteresis and creep. squeeze reports below target, pause on one-sided contact, both contacts, overload or out-of-range fault. It cannot detect every failed sensor, prove friction or keep an object from slipping. Use independent retention where a dropped object could cause harm.
+
+## Holding and folding
+
+The [static study](../review/Gravity.txt) uses measured CAD volumes with assumed densities, catalog actuator masses and a 130 g cable allowance. Gravity.csv contains signed holding moments in N·m about X, without a multiplier. The summary multiplies absolute joint maxima by 1.5 for screening. Weigh actual assemblies and locate their centers before calculating feedforward. Gravity compensation needs independent direction, limit and thermal checks. It does not prevent a drop on loss of power.
+
+| Case | Shoulder | Elbow | Wrist |
+|---|---:|---:|---:|
+| Large hand, empty | 6.08 N·m | 2.66 N·m | 0.56 N·m |
+| Screen at display pose, no touch | 8.31 N·m | 3.74 N·m | 0.15 N·m |
+| 10 lb on captive hook, only final close lift | 21.06 N·m | 9.01 N·m | 3.98 N·m |
+
+For the hook case, a hypothetical support edge 130 mm ahead of the origin would need roughly 3.70 kg of additional centered mass beyond this arm model for the tipping calculation. That is a sensitivity check. Measure the donor’s true center of mass, wheel and caster contact polygon, traction and all tip directions. External stabilization is essential for the current bench study. Dynamic loads, a person touching the screen, cable snags, acceleration, bearing side loads and heat can invalidate a static comparison.
+
+**Mechanical locks remain unfinished.** Shoulder and elbow bands wrap Ø60 and Ø44 rotating drums. The wrist uses a moving band around a Ø60 stationary collar. Released radial clearance is 0.32 mm. At the hook screening moments the tangential reactions alone are about 702, 410 and 133 N respectively. These values give torque divided by radius. Determining the spring forces requires a friction and linkage model. The collar has 0.05 mm radial assembly clearance and still needs a verified torque path. The thin wrist tab in particular needs a load-rated metal design. Liner friction, anchoring, bidirectional holding, spring preload, powered release, applied-state detection and independent drop protection have not been established. The display has no qualified automatic lock. Never rely on these layout parts or the drive holding current to support a device or load.
+
+shutter_review requires an allowed tool, agreement of all three homes and applied-lock inputs, a verified continuous encoder branch within supplied tolerances, fresh feedback, no fault, stopped arm, no payload, clear shutter and removed fixture. The grippers add a closed-gap requirement. The hook adds a secured-keeper requirement. The phone, camera and tablet always block closure. Switches, independent safety logic and physical testing are still required. For trials, mechanically restrain all parts and check the shutter by hand.

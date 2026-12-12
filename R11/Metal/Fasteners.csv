@@ -1,0 +1,12 @@
+group,qty,size,head,stack_mm,penetration_or_projection_mm,depth_or_allowance_mm
+Q_anchor,4,M5 x 25,button,17.9,7.1,8
+Q_foot,2,M5 x 14,button,7.92,6.08,7
+A_keel,4,M5 x 25,button,19.5,5.5,7
+B_stator,10,M4 x 10,button,4.75,5.25,6
+C_angle,2,M5 x 14,button,7.92,6.08,8
+D_shoulder,9,M5 x 14,socket,9.5,4.5,6.5
+E_elbow_case,8,M3 x 12,button,4.75,7.25,8.5
+F_elbow,6,M4 x 18,button,14.25,3.75,6
+G_wrist_case,4,M3 x 8,button,4.75,3.25,4
+H_wrist,6,M3 x 8,button,4.75,3.25,5
+S_lug_bolt,1,M4 x 8,button,4.2,3.8,6

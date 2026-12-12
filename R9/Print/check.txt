@@ -1,0 +1,2 @@
+122 single-volume watertight meshes with consistent winding. All sit at Z0 and fit 220 x 220 x 250 mm before print aids.
+Maximum X Y Z in mm across separate jobs [204.4  193.36 243.5 ]

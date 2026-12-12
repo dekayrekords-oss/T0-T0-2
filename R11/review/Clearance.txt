@@ -1,0 +1,9 @@
+131 large-hand samples. Moving cartridge parts vs torso, shutter, docks and lower modules. 5 mm search. Internal interfaces and fixed mount excluded.
+parked chest 2.500 mm H_wrist_05 shell_front_plate 0
+parked shutter 3.241 mm W_brake_strap main_web 0
+opening chest 2.500 mm H_wrist_05 shell_front_plate 1
+opening shutter 3.241 mm W_brake_strap main_web 5
+deploy chest 1.950 mm K_change_02 shell_front_plate 22
+deploy shutter 3.492 mm 06_humerus weighted_edge 60
+open jaws chest 5.000 mm >=5  
+open jaws shutter 5.000 mm >=5  

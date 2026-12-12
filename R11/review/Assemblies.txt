@@ -1,0 +1,16 @@
+Large 192
+Reimport OK Large 192
+Folded_large 192
+Reimport OK Folded_large 192
+Medium 192
+Reimport OK Medium 192
+Small 192
+Reimport OK Small 192
+Camera 125
+Reimport OK Camera 125
+Phone 127
+Reimport OK Phone 127
+Tablet 141
+Reimport OK Tablet 141
+Hook 128
+Reimport OK Hook 128

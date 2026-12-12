@@ -1,0 +1,21 @@
+Single-volume, bed zero, Bambu X1C 0.4 PLA Basic / 0.20 Standard, auto support, one part per job: 67 successful files. Warnings 0
+00 grams incl repeats 348
+01 grams incl repeats 156
+03 grams incl repeats 1443
+04 grams incl repeats 195
+05 grams incl repeats 174
+06 grams incl repeats 66
+Millimetre DXFs audited 12
+Small flat 40 mm across jaws 31 positions to nominal contact, no interference. No compliance or grip test.
+Small round 32 mm across jaws 31 positions to nominal contact, no interference. No compliance or grip test.
+Medium flat 80 mm across jaws 31 positions to nominal contact, no interference. No compliance or grip test.
+Medium round 66 mm across jaws 31 positions to nominal contact, no interference. No compliance or grip test.
+Large flat 125 mm across jaws 31 positions to nominal contact, no interference. No compliance or grip test.
+Large round 90 mm across jaws 31 positions to nominal contact, no interference. No compliance or grip test.
+Small 38 sampled withdrawal steps vs arm, change fasteners removed. External support assumed.
+Medium 38 sampled withdrawal steps vs arm, change fasteners removed. External support assumed.
+Large 38 sampled withdrawal steps vs arm, change fasteners removed. External support assumed.
+Camera 38 sampled withdrawal steps vs arm, change fasteners removed. External support assumed.
+Tablet 38 sampled withdrawal steps vs arm, change fasteners removed. External support assumed.
+Phone 38 sampled withdrawal steps vs arm, change fasteners removed. External support assumed.
+Hook 38 sampled withdrawal steps vs arm, change fasteners removed. External support assumed.

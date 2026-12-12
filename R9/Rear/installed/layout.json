@@ -1,0 +1,106 @@
+{
+  "cassette": {
+    "color": "graphite",
+    "volume_mm3": 123307.68
+  },
+  "hatch": {
+    "color": "porcelain",
+    "volume_mm3": 25492.59
+  },
+  "wire_bushing": {
+    "color": "aqua",
+    "volume_mm3": 642.22
+  },
+  "socket": {
+    "color": "tangerine",
+    "volume_mm3": 18956.64
+  },
+  "anchor_0": {
+    "color": "aqua",
+    "volume_mm3": 2852.29
+  },
+  "nut_0": {
+    "color": "stainless",
+    "volume_mm3": 95.58
+  },
+  "drawbolt_0": {
+    "color": "stainless",
+    "volume_mm3": 889.24
+  },
+  "anchor_1": {
+    "color": "aqua",
+    "volume_mm3": 2852.29
+  },
+  "nut_1": {
+    "color": "stainless",
+    "volume_mm3": 95.58
+  },
+  "drawbolt_1": {
+    "color": "stainless",
+    "volume_mm3": 889.24
+  },
+  "lid_insert_0": {
+    "color": "brass",
+    "volume_mm3": 27.49
+  },
+  "lid_M3_0": {
+    "color": "stainless",
+    "volume_mm3": 66.0
+  },
+  "lid_insert_1": {
+    "color": "brass",
+    "volume_mm3": 27.49
+  },
+  "lid_M3_1": {
+    "color": "stainless",
+    "volume_mm3": 66.0
+  },
+  "lid_insert_2": {
+    "color": "brass",
+    "volume_mm3": 27.49
+  },
+  "lid_M3_2": {
+    "color": "stainless",
+    "volume_mm3": 66.0
+  },
+  "lid_insert_3": {
+    "color": "brass",
+    "volume_mm3": 27.49
+  },
+  "lid_M3_3": {
+    "color": "stainless",
+    "volume_mm3": 66.0
+  },
+  "cup_insert_0": {
+    "color": "brass",
+    "volume_mm3": 27.49
+  },
+  "cup_M3_0": {
+    "color": "stainless",
+    "volume_mm3": 80.84
+  },
+  "cup_insert_1": {
+    "color": "brass",
+    "volume_mm3": 27.49
+  },
+  "cup_M3_1": {
+    "color": "stainless",
+    "volume_mm3": 80.84
+  },
+  "cup_insert_2": {
+    "color": "brass",
+    "volume_mm3": 27.49
+  },
+  "cup_M3_2": {
+    "color": "stainless",
+    "volume_mm3": 80.84
+  },
+  "cup_insert_3": {
+    "color": "brass",
+    "volume_mm3": 27.49
+  },
+  "cup_M3_3": {
+    "color": "stainless",
+    "volume_mm3": 80.84
+  }
+}

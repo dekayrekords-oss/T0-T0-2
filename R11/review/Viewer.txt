@@ -1,0 +1,10 @@
+JS []
+Medium OK
+Small OK
+Hook OK
+Bare OK
+Phone OK
+Camera OK
+Tablet OK
+Large OK
+Interactive arm, park, play/pause, attachments, fixture, brakes, split and mobile OK. Errors []

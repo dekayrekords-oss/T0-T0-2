@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="en"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Toto R11 • Interchangeable tools</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e5e9ed;color:#15222c;font:14px -apple-system,BlinkMacSystemFont,Arial,sans-serif;overflow:hidden}main{height:100dvh;display:flex;flex-direction:column;padding:20px 26px;gap:12px;background:radial-gradient(70% 75% at 49% 45%,#fff,#d9e1e6)}header,nav,footer,.row{display:flex;align-items:center;gap:7px;flex-wrap:wrap}header{justify-content:space-between}b.logo{font-size:20px;letter-spacing:.18em}.logo small{font:600 11px Menlo,monospace;letter-spacing:.08em;border:1px solid #84929c;border-radius:4px;padding:4px 7px;vertical-align:middle}#stage{position:relative;min-height:0;flex:1}canvas{height:100%;width:100%;display:block;outline:0;touch-action:none}button,select,.tag{font:600 13px inherit;font-family:inherit;font-size:13px;font-weight:550;cursor:pointer;padding:10px 14px;border-radius:7px;background:#ffffffbe;border:1px solid #a2adb745;color:inherit}button:hover,select:hover{background:white}button.active{background:#20303d;color:white}button:focus-visible{outline:3px solid #188b98}.tag{font:600 11px Menlo,monospace;text-transform:uppercase;letter-spacing:.08em;color:#874316;background:#fff1db;cursor:default}h1{font-size:23px;line-height:1.1;margin:6px 0 5px;letter-spacing:-.03em}#heading,#note{pointer-events:none;position:absolute;left:0;top:6px}#note{top:auto;bottom:0;font:12px Menlo,monospace;background:#f2f6f8cf;padding:7px 11px;border-radius:6px}#heading{font-size:13px;color:#455a68}h1{color:#162935}.label{color:#576872;font-size:12px;font-weight:500}.bar{background:#f9fbfcdd;border-radius:12px;padding:13px 16px;box-shadow:0 5px 18px #64758a14}footer{flex-wrap:nowrap}footer input{flex:1;min-width:30px;accent-color:#e76825;cursor:pointer}#play{background:#da571a;color:white;min-width:85px}#state{font-size:13px;font-weight:650;min-width:111px;text-align:right}.legend{display:flex;gap:10px;justify-content:space-between;font-size:12px;margin-top:10px;color:#4e5f6a}#axes{font-family:Menlo,monospace}#note:empty{display:none}#right{margin-left:auto}button,select{white-space:nowrap}.mini{font-size:11px;letter-spacing:.07em;text-transform:uppercase}
+@media(max-width:710px){main{padding:13px;gap:8px}button,select{font-size:12px;padding:8px 9px}b.logo{font-size:17px}#right{margin-left:0}nav{gap:5px}.tag{padding:6px;font-size:10px}.legend{display:block;margin-top:5px;font-size:10.5px;line-height:1.75}.bar{padding:9px}h1{font-size:20px}#state{min-width:73px;font-size:11px}#play{min-width:55px}#heading{top:0;font-size:11px}#note{font-size:10px}.label{display:none}#axes{display:block}}
+#tool{background:#fff;font-size:14px;color:#133648;border:1px solid #91a6af}button:disabled,input:disabled{opacity:.36;cursor:default}#detail{max-width:min(460px,92vw);display:inline-block;font-weight:520}#heading{background:#e8eef2ce;padding:6px 10px 9px;border-radius:7px;top:5px}#headingText{margin-top:0;font-size:20px}@media(max-width:710px){#headingText{font-size:16px}#tool{font-size:12px}#heading{font-size:11px;padding:3px 5px 5px}#detail{max-width:80vw}} </style><main><header><b class="logo">TOTO <small>R11</small></b><span class="tag">Prototype • no load rating</span></header>
+<nav><select id="tool" aria-label="Attachment"><option>Large</option><option>Medium</option><option>Small</option><option>Camera</option><option>Tablet</option><option>Phone</option><option>Hook</option><option>Bare</option></select><button id="arm">Arm</button><button id="whole">In chest</button><button id="jaw">Tool</button><button id="jig">Zero jig</button><button id="brake">Brakes</button><button id="split">Separate</button><button id="right">Reverse</button></nav>
+<div id="stage"><canvas id="c"></canvas><div id="heading"><h1 id="headingText"></h1><span id="detail"></span></div><div id="note"></div></div>
+<div class="bar"><footer><button id="play">Play</button><button id="home">Park</button><input type="range" min="0" max="330" value="330" step="1" aria-label="Deployment" id="slider"><button id="lift">Deploy</button><div id="state">Raise</div></footer>
+<div class="legend"><span id="axes"></span><span>Drag to orbit · Pinch to zoom · Select a part for its name</span></div></div></main>
+<script>__THREE__</script><script>__ORBIT__</script>
+<script>
+const D=__MODEL__,raw=__RAW__,el=x=>document.getElementById(x),T=THREE,v=(x,y,z)=>new T.Vector3(x,y,z)
+const canvas=el('c'),r=new T.WebGLRenderer({canvas,alpha:true,antialias:true}),s=new T.Scene(),cam=new T.OrthographicCamera(-1,1,1,-1,.5,5000),ctl=new T.OrbitControls(cam,canvas)
+r.setPixelRatio(Math.min(devicePixelRatio,1.75));r.outputEncoding=T.sRGBEncoding;cam.up.set(0,0,1);ctl.enableDamping=true;ctl.dampingFactor=.14;ctl.minZoom=.25;ctl.maxZoom=12
+const pieces={},groups={},mats={};let mode='arm',frame=330,on=false,spread=false,span,rev=1,dirty=true,last=0,startFrame=0
+const render=()=>{dirty=true};ctl.addEventListener('change',render)
+function dec(x){const b=atob(x),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u.buffer}
+for(const [key,g,col,p,f] of raw){
+ let geo=new T.BufferGeometry(),points=Float32Array.from(new Int16Array(dec(p)),a=>a/24),index=points.length/3<65536?new Uint16Array(dec(f)):new Uint32Array(dec(f))
+ geo.setAttribute('position',new T.BufferAttribute(points,3));geo.setIndex(new T.BufferAttribute(index,1));geo.computeVertexNormals()
+ if(!mats[col])mats[col]=new T.MeshStandardMaterial({color:new T.Color('#'+D.colors[col]).convertSRGBToLinear(),roughness:.46,metalness:col==='ice'||col==='chalk'?.1:.32,flatShading:true,side:T.DoubleSide})
+ const obj=pieces[key]=new T.Mesh(geo,mats[col]);obj.name=key
+ if(!groups[g]){groups[g]=new T.Group();groups[g].matrixAutoUpdate=false;s.add(groups[g])}
+ groups[g].add(obj);obj.userData.g=g
+}
+raw.length=0;s.add(new T.HemisphereLight(0xffffff,0xcad3da,.49))
+for(let [a,b,c,p] of [[2,-1,3,.79],[-2,-1,1,.41],[1,3,1,.71]]){let l=new T.DirectionalLight(0xfffafa,p);l.position.set(a,b,c);s.add(l)}
+function size(){let w=canvas.clientWidth,h=canvas.clientHeight;if(!w||!h)return;let k=w/h,u=Math.max(span[1],span[0]/k)*.5;cam.left=-u*k;cam.right=u*k;cam.top=u;cam.bottom=-u;cam.updateProjectionMatrix();r.setSize(w,h,false);render()}
+let tool='Large',F=D.anim[tool];const tk=new Set(Object.values(D.tools).flat()),names={Large:'Large parallel jaws',Medium:'Medium parallel jaws',Small:'Small parallel jaws',Hook:'Metal hook',Phone:'MagSafe carrier',Camera:'¼-20 camera deck',Tablet:'iPad Air 5 cradle',Bare:'Bare wrist'}
+const notes={Large:'134 mm modeled opening · 125 mm target',Medium:'88 mm modeled opening · 80 mm target',Small:'48 mm modeled opening · 40 mm target',Hook:'Hand-fitted keeper · no lifting approval',Phone:'A2140 puck · case tether · remove before folding',Camera:'¼-20 screw · attach outboard only',Tablet:'112 cm screen center · external support required',Bare:'Three RobStride joints · two-screw tool interface'}
+function setFrame(i){
+ frame=Math.min(F.length-1,Math.max(0,Math.round(i)));el('slider').value=frame
+ const [tr,q]=F[frame]
+ for(const [k,p] of Object.entries(groups)){
+  if(!tr[k])continue;p.matrix.set(...tr[k].flat());p.matrixWorldNeedsUpdate=true
+ }
+ const isGrip=['Small','Medium','Large'].includes(tool),seg=Math.ceil(frame/14)
+ for(const [k,o] of Object.entries(pieces)){
+  let g=o.userData.g,body=['world','door'].includes(g)||g.startsWith('web'),kit=tk.has(k),isTool=D.tools[tool].includes(k)
+  let show=(body?mode==='whole':kit?isTool:true)
+  if(mode==='jaw')show=isTool||g==='hand'||k.startsWith('W_')||k.startsWith('08_fore')
+  if(g==='datum')show=mode==='jig'
+  if(mode==='brake')show=/brake|home_|lug|stator_collar/.test(k)||['01_reaction','05_index','06_humerus','07_elbow_ring_1','07_elbow_ring_2','08_forearm','09_wrist_land'].includes(k)
+  o.visible=show;o.position.set(0,0,0)
+  if(spread&&isTool){
+   if(k.startsWith('K_change')||k.startsWith('HOOK_Q_0'))o.position.x=42
+   else{o.position.x=-26;o.position.z=38}
+  }
+ }
+ let [a,b,c,d]=q;el('axes').textContent='S '+Math.round(a)+'°   E '+Math.round(b-a)+'°   W '+Math.round(c-b)+'°'+(isGrip?'   GAP '+Math.max(3,d).toFixed(0)+' mm':'')
+ el('state').textContent=mode==='jig'?'Bench only':F.length===1?'Tool fitted':!frame?'Parked':seg<2?'Opening':seg<6?'Unfolding':seg<10?'Clearing sill':seg<=12?'At work':isGrip?'Jaws open':tool==='Bare'?'Device position':'Hook'
+ render()
+}
+function stop(){on=false;el('play').textContent='Play'}
+function view(m,reset=true){
+ stop();mode=m;el('note').textContent=''
+ if(mode==='jig'){tool='Bare';el('tool').value=tool}
+ F=D.anim[tool];el('slider').max=F.length-1
+ if(reset)frame=m==='jig'?0:F.length-1
+ for(let id of ['play','slider','home','lift'])el(id).disabled=F.length===1||m==='jig'
+ el('split').disabled=tool==='Bare'||mode==='brake'
+ let u=[[0,-202,233],[1.7,-.85,.78],[748,482]]
+ if(tool==='Hook')u=[[-10,-95,224],[1.65,-.8,.67],[545,420]]
+ if(tool==='Tablet')u=[[0,-153,632],[.79,-1,.28],[714,1480]]
+ if(tool==='Phone'||tool==='Camera')u=[[0,-145,298],[1.05,-.8,.57],[613,558]]
+ if(m==='whole')u=tool==='Tablet'?[[0,-80,615],[.82,-1,.29],[740,1500]]:[[0,-129,230],[.95,-1,.43],[870,704]]
+ if(m==='jaw')u=({Tablet:[[30,-288,1100],[.72,-1,.48],[430,425]],Phone:[[32,-285,422],[.5,1,.38],[345,360]],Camera:[[30,-290,342],[1,-.65,.76],[218,164]],Hook:[[40,-244,197],[1,-.65,.5],[222,218]],Bare:[[25,-291,276],[1,-.65,.5],[227,235]]})[tool]||[[32,-398,251],[1.4,-.57,.57],[367,337]]
+ if(m==='jig')u=[[-8,-10,224],[1,-.6,.5],[458,420]]
+ if(m==='brake')u=[[-10,-145,270],[1,-.42,.7],[522,395]]
+ span=u[2].map(a=>a*(spread?1.18:1));el('headingText').textContent=m==='jig'?'Park calibration bridge':m==='brake'?'Three output bands':names[tool]
+ el('detail').textContent=m==='jig'?'Bare arm · eight references · remove before motion':m==='brake'?'Released fit study · actuator and holding torque unverified':notes[tool]
+ ctl.target.set(...u[0]);cam.position.copy(ctl.target).add(v(u[1][0]*rev,u[1][1],u[1][2]).normalize().multiplyScalar(2020));cam.zoom=1;cam.lookAt(ctl.target);ctl.update()
+ for(let k of ['arm','whole','jaw','brake','jig','split'])el(k).classList.toggle('active',k==='split'?spread:k===mode)
+ size();setFrame(frame)
+}
+function choose(m){rev=1;spread=false;view(m)}
+for(let k of ['arm','whole','jaw','brake','jig'])el(k).onclick=()=>choose(k)
+el('tool').onchange=e=>{tool=e.target.value;choose(mode==='jig'||mode==='brake'?'arm':mode)}
+el('split').onclick=()=>{spread=!spread;view('jaw')}
+el('right').onclick=()=>{rev*=-1;view(mode,false)}
+function seek(i){stop();if(mode==='jaw'||spread)choose('arm');setFrame(i)}
+el('slider').oninput=e=>seek(+e.target.value);el('home').onclick=()=>seek(0);el('lift').onclick=()=>seek(F.length-1)
+el('play').onclick=()=>{if(on){stop();return}if(mode==='jaw'||spread)choose('arm');if(frame===F.length-1)setFrame(0);on=true;last=performance.now();startFrame=frame;el('play').textContent='Pause'}
+let down;canvas.addEventListener('pointerdown',e=>{down=[e.clientX,e.clientY]});canvas.addEventListener('pointerup',e=>{if(!down||Math.hypot(down[0]-e.clientX,down[1]-e.clientY)>5)return;let box=canvas.getBoundingClientRect(),p=new T.Vector2((e.clientX-box.left)/box.width*2-1,1-(e.clientY-box.top)/box.height*2),ray=new T.Raycaster();ray.setFromCamera(p,cam);let h=ray.intersectObjects(Object.values(pieces).filter(x=>x.visible),false)[0];el('note').textContent=h?h.object.name.replaceAll('_',' '):''})
+function draw(t){if(on){let v=Math.floor((t-last)/55)+startFrame;if(v!==frame)setFrame(v);if(frame===F.length-1)stop()}ctl.update();if(dirty){r.render(s,cam);dirty=false}requestAnimationFrame(draw)}
+view(mode);new ResizeObserver(size).observe(el('stage'));requestAnimationFrame(draw)
+</script></html>

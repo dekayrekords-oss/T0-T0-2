@@ -1,0 +1,2 @@
+PASS synthetic tests only: zero offsets, wrap, polarity, direction-dependent compensation and bounds, signed static gravity, 303 jaw openings and limits, two force channels and errors, planar calibration, home and lock disagreement, stale data, jig and tool restrictions. No hardware commands.
+PASS tool center positions, finite-difference Jacobian, invalid inputs, keeper and strict interlock channels.

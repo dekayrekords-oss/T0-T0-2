@@ -1,0 +1,5 @@
+Band channels finished, shoulder carrier [23.58 34.41 26.04] mm
+01_Shoulder_motor 28 valid solids
+03_Wrist_and_hand 34 valid solids
+04_Enclosure 5 valid solids
+07_Camera 6 valid solids

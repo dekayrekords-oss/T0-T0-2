@@ -1,0 +1,6 @@
+30-tooth loose demonstrator, positions with overlapping flanks 0 []
+First flank contact, direction -1 at nine worm offsets, degrees [0.6 0.6 0.7 0.6 0.6 0.6 0.6 0.6 0.6]
+First flank contact, direction 1 at nine worm offsets, degrees [0.6 0.6 0.6 0.6 0.6 0.6 0.7 0.6 0.6]
+worm_single_start [17.6 17.6 19.6]
+wheel_30T [31.535 31.6    9.64 ]
+One-piece open jig. Gear blanks clear both supports. Removable dummy pins 5.9 and 15.9 mm.

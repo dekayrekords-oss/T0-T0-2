@@ -1,0 +1,5 @@
+group,qty,size,head,stack_mm,penetration_or_projection_mm,depth_or_allowance_mm
+K_change,2,M4 x 12,button,4.75,7.25,8
+PAD_saddle,2,M4 x 35,button,28,7,8
+PAD_base,2,M4 x 35,button,28,7,8
+PAD_cap,2,M4 x 35,button,28,7,8

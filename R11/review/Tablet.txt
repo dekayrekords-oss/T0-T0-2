@@ -1,0 +1,4 @@
+Initial XYZ mm: [-154.   -321.31   97.95] [ 153.8   83.  1230. ]
+pose 0 474 distinct checks
+Arm components 141 body and shutter 277 samples 1 minimum z (97.94999694824219, 'Q_anchor_01', 0)
+Conflicts above 0.005 cubic mm 0

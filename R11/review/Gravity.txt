@@ -1,0 +1,10 @@
+Offline only. These are static model estimates. 10 lb on the hook during final lift only. Other grippers empty. Camera deck empty. Phone 240g + puck 55g, tablet 462g.
+Bare model mass incl devices, kg 3.438 factored |Nm| S E W and other centered kg for hypothetical support at -130 mm: [4.015 1.295 0.031 0.   ]
+Small model mass incl devices, kg 3.746 factored |Nm| S E W and other centered kg for hypothetical support at -130 mm: [5.816 2.465 0.436 0.   ]
+Medium model mass incl devices, kg 3.762 factored |Nm| S E W and other centered kg for hypothetical support at -130 mm: [5.937 2.554 0.489 0.   ]
+Large model mass incl devices, kg 3.778 factored |Nm| S E W and other centered kg for hypothetical support at -130 mm: [6.08  2.664 0.56  0.   ]
+Camera model mass incl devices, kg 3.479 factored |Nm| S E W and other centered kg for hypothetical support at -130 mm: [4.176 1.37  0.    0.   ]
+Tablet model mass incl devices, kg 4.345 factored |Nm| S E W and other centered kg for hypothetical support at -130 mm: [8.313 3.737 0.152 0.166]
+Phone model mass incl devices, kg 3.827 factored |Nm| S E W and other centered kg for hypothetical support at -130 mm: [5.822 2.306 0.047 0.   ]
+Hook model mass incl devices, kg 3.472 factored |Nm| S E W and other centered kg for hypothetical support at -130 mm: [21.063  9.005  3.982  3.701]
+CAD centers, maker upper actuator mass, 0.13 kg wiring, 1.25 g/cc printed parts, aluminum stock, steel hardware proxy. Independent axis maxima. Excludes actual cable drag, hardware variation, accelerations, touch and side tipping.

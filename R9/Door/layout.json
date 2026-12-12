@@ -1,0 +1,140 @@
+{
+ "main_web": [
+  1,
+  "chalk",
+  true,
+  false
+ ],
+ "tongue": [
+  2,
+  "chalk",
+  true,
+  false
+ ],
+ "weighted_edge": [
+  3,
+  "dark",
+  true,
+  true
+ ],
+ "L_tape": [
+  4,
+  "titanium",
+  true,
+  false
+ ],
+ "L_print5": [
+  5,
+  "dark",
+  true,
+  false
+ ],
+ "L_print6": [
+  6,
+  "dark",
+  true,
+  false
+ ],
+ "L_chevron": [
+  7,
+  "titanium",
+  true,
+  false
+ ],
+ "L_shoe": [
+  0,
+  "titanium",
+  false,
+  true
+ ],
+ "L_stub": [
+  0,
+  "steel",
+  false,
+  false
+ ],
+ "L_edge_switch": [
+  0,
+  "foam",
+  false,
+  false
+ ],
+ "R_tape": [
+  4,
+  "titanium",
+  true,
+  false
+ ],
+ "R_print5": [
+  5,
+  "dark",
+  true,
+  false
+ ],
+ "R_print6": [
+  6,
+  "dark",
+  true,
+  false
+ ],
+ "R_chevron": [
+  7,
+  "titanium",
+  true,
+  false
+ ],
+ "R_shoe": [
+  0,
+  "titanium",
+  false,
+  true
+ ],
+ "R_stub": [
+  0,
+  "steel",
+  false,
+  false
+ ],
+ "R_edge_switch": [
+  0,
+  "foam",
+  false,
+  false
+ ],
+ "amber_tab": [
+  8,
+  "copper",
+  true,
+  false
+ ],
+ "drive_keepout": [
+  0,
+  "dark",
+  false,
+  false
+ ],
+ "tube": [
+  0,
+  "steel",
+  false,
+  false
+ ],
+ "roll_space": [
+  0,
+  "ink",
+  false,
+  false
+ ],
+ "idler": [
+  0,
+  "titanium",
+  false,
+  false
+ ],
+ "perforated_cover": [
+  0,
+  "chalk",
+  false,
+  true
+ ]
+}

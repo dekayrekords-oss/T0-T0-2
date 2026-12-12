@@ -1,0 +1,13 @@
+part,stock_mm,width_mm,height_mm,mass_g,file
+Q_15_bridge,4.75,88.0,72.0,79.1,Q_15_bridge_4.75mm.dxf
+Q_16_understrap,4.75,28.0,62.0,20.7,Q_16_understrap_4.75mm.dxf
+01_reaction,4.75,118.0,118.0,81.2,01_reaction_4.75mm.dxf
+02_keel,4.75,118.0,215.05,160.6,02_keel_4.75mm.dxf
+05_index,4.75,60.0,60.0,28.6,05_index_4.75mm.dxf
+06_humerus,4.75,94.0,212.0,102.6,06_humerus_4.75mm.dxf
+07_elbow_ring_1,4.75,44.0,44.0,16.2,07_elbow_ring_1_4.75mm.dxf
+07_elbow_ring_2,4.75,44.0,44.0,16.2,07_elbow_ring_2_4.75mm.dxf
+08_forearm,4.75,54.0,222.0,74.0,08_forearm_4.75mm.dxf
+09_wrist_land,4.75,42.0,76.0,31.3,09_wrist_land_4.75mm.dxf
+HOOK_frame,4.75,37.0,83.0,21.3,HOOK_frame_4.75mm.dxf
+HOOK_keeper,4.75,36.0,8.0,3.4,HOOK_keeper_4.75mm.dxf

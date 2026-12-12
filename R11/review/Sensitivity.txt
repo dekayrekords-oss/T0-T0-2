@@ -1,0 +1,4 @@
+Illustrative independent ±0.10 degree errors at each of three axes. All 8 sign corners. No compliance or joint play included.
+Large sample 22 tool YZ [10 40] world YZ [-101.4    271.357] mm, maximum change at sampled error corners 0.456 mm
+Large sample 130 tool YZ [  0.    159.215] world YZ [-439.507  232.618] mm, maximum change at sampled error corners 1.654 mm
+Tablet sample 0 tool YZ [-19.85  832.927] world YZ [-309.744 1120.   ] mm, maximum change at sampled error corners 4.486 mm

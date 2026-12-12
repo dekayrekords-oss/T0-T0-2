@@ -1,0 +1,56 @@
+Bare rechecked all pairs involving wrist band, camera inserts or relieved tool interface
+Initial XYZ mm: [-154.   -118.44   97.95] [ 65.  83. 341.]
+pose 0 25 distinct checks
+pose 100 550 distinct checks
+pose 200 832 distinct checks
+pose 300 1132 distinct checks
+Arm components 118 body and shutter 277 samples 326 minimum z (97.94999694824219, 'Q_anchor_01', 0)
+Conflicts above 0.005 cubic mm 0
+Small rechecked all pairs involving wrist band, camera inserts or relieved tool interface
+Initial XYZ mm: [-154.   -118.44   97.95] [ 65.55  83.   341.  ]
+pose 0 133 distinct checks
+pose 100 1698 distinct checks
+pose 200 2354 distinct checks
+pose 300 3057 distinct checks
+Arm components 192 body and shutter 277 samples 326 minimum z (97.94999694824219, 'Q_anchor_01', 0)
+Conflicts above 0.005 cubic mm 0
+Medium rechecked all pairs involving wrist band, camera inserts or relieved tool interface
+Initial XYZ mm: [-154.   -118.44   97.95] [ 65.55  83.   341.  ]
+pose 0 126 distinct checks
+pose 100 1659 distinct checks
+pose 200 2314 distinct checks
+pose 300 3012 distinct checks
+Arm components 192 body and shutter 277 samples 326 minimum z (97.94999694824219, 'Q_anchor_01', 0)
+Conflicts above 0.005 cubic mm 0
+Large rechecked all pairs involving wrist band, camera inserts or relieved tool interface
+Initial XYZ mm: [-154.   -118.44   97.95] [ 65.55  83.   341.  ]
+pose 0 116 distinct checks
+pose 100 1630 distinct checks
+pose 200 2284 distinct checks
+pose 300 2977 distinct checks
+Arm components 192 body and shutter 277 samples 326 minimum z (97.94999694824219, 'Q_anchor_01', 0)
+Conflicts above 0.005 cubic mm 0
+Camera rechecked all pairs involving wrist band, camera inserts or relieved tool interface
+Initial XYZ mm: [-154.   -321.31   97.95] [ 65.55  83.   354.07]
+pose 0 22 distinct checks
+Arm components 125 body and shutter 277 samples 1 minimum z (97.94999694824219, 'Q_anchor_01', 0)
+Conflicts above 0.005 cubic mm 0
+Tablet rechecked all pairs involving wrist band, camera inserts or relieved tool interface
+Initial XYZ mm: [-154.   -321.31   97.95] [ 153.8   83.  1230. ]
+pose 0 24 distinct checks
+Arm components 141 body and shutter 277 samples 1 minimum z (97.94999694824219, 'Q_anchor_01', 0)
+Conflicts above 0.005 cubic mm 0
+Phone rechecked all pairs involving wrist band, camera inserts or relieved tool interface
+Initial XYZ mm: [-154.   -321.31   97.95] [ 89.    83.   510.07]
+pose 0 26 distinct checks
+Arm components 127 body and shutter 277 samples 1 minimum z (97.94999694824219, 'Q_anchor_01', 0)
+Conflicts above 0.005 cubic mm 0
+Hook rechecked all pairs involving wrist band, camera inserts or relieved tool interface
+Initial XYZ mm: [-154.   -118.44   97.95] [ 65.55  83.   341.  ]
+pose 0 41 distinct checks
+pose 100 988 distinct checks
+pose 200 1456 distinct checks
+pose 300 1965 distinct checks
+pose 400 2353 distinct checks
+Arm components 128 body and shutter 277 samples 401 minimum z (15.740694307922212, 'HOOK_frame', 325)
+Conflicts above 0.005 cubic mm 0
