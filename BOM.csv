@@ -1,0 +1,165 @@
+Selection,Qty,Role,Item,Source
+Arm stand-ins,4,Print,03_column_x4.stl,R11/Print/00_dummies/03_column_x4.stl
+Arm stand-ins,1,Print,04_angle.stl,R11/Print/00_dummies/04_angle.stl
+Arm stand-ins,1,Print,E06_body.stl,R11/Print/00_dummies/E06_body.stl
+Arm stand-ins,1,Print,E06_disc.stl,R11/Print/00_dummies/E06_disc.stl
+Jaw stand-ins,2,Print,MG996R_disc_x2.stl,R11/Print/00_dummies/MG996R_disc_x2.stl
+Jaw stand-ins,2,Print,MG996R_fit_x2.stl,R11/Print/00_dummies/MG996R_fit_x2.stl
+Arm stand-ins,4,Print,Q_sleeve_x4.stl,R11/Print/00_dummies/Q_sleeve_x4.stl
+Arm stand-ins,1,Print,S04_body.stl,R11/Print/00_dummies/S04_body.stl
+Arm stand-ins,1,Print,S04_disc.stl,R11/Print/00_dummies/S04_disc.stl
+Arm stand-ins,1,Print,Vision_fit.stl,R11/Print/00_dummies/Vision_fit.stl
+Arm stand-ins,1,Print,W00_body.stl,R11/Print/00_dummies/W00_body.stl
+Arm stand-ins,1,Print,W00_disc.stl,R11/Print/00_dummies/W00_disc.stl
+Mock plates,1,Print,01_reaction_4.75mm.stl,R11/Print/01_fit/01_reaction_4.75mm.stl
+Mock plates,1,Print,02_keel_4.75mm.stl,R11/Print/01_fit/02_keel_4.75mm.stl
+Mock plates,1,Print,05_index_4.75mm.stl,R11/Print/01_fit/05_index_4.75mm.stl
+Mock plates,1,Print,06_humerus_4.75mm.stl,R11/Print/01_fit/06_humerus_4.75mm.stl
+Mock plates,1,Print,07_elbow_ring_1_4.75mm.stl,R11/Print/01_fit/07_elbow_ring_1_4.75mm.stl
+Mock plates,1,Print,07_elbow_ring_2_4.75mm.stl,R11/Print/01_fit/07_elbow_ring_2_4.75mm.stl
+Mock plates,1,Print,08_forearm_4.75mm.stl,R11/Print/01_fit/08_forearm_4.75mm.stl
+Mock plates,1,Print,09_wrist_land_4.75mm.stl,R11/Print/01_fit/09_wrist_land_4.75mm.stl
+Hook,1,Print,HOOK_frame_4.75mm.stl,R11/Print/01_fit/HOOK_frame_4.75mm.stl
+Hook,1,Print,HOOK_keeper_4.75mm.stl,R11/Print/01_fit/HOOK_keeper_4.75mm.stl
+Mock plates,1,Print,Q_15_bridge_4.75mm.stl,R11/Print/01_fit/Q_15_bridge_4.75mm.stl
+Mock plates,1,Print,Q_16_understrap_4.75mm.stl,R11/Print/01_fit/Q_16_understrap_4.75mm.stl
+Chest replacements,1,Print,mech_lower_power_shelf.stl,R11/Print/03_chest/mech_lower_power_shelf.stl
+Chest replacements,1,Print,mech_ring_lower_FL.stl,R11/Print/03_chest/mech_ring_lower_FL.stl
+Chest replacements,1,Print,mech_ring_lower_RL.stl,R11/Print/03_chest/mech_ring_lower_RL.stl
+Chest replacements,1,Print,mech_ring_mid_F.stl,R11/Print/03_chest/mech_ring_mid_F.stl
+Chest replacements,1,Print,shell_front_plate.stl,R11/Print/03_chest/shell_front_plate.stl
+Chest replacements,1,Print,shell_torso_flank_L.stl,R11/Print/03_chest/shell_torso_flank_L.stl
+Chest replacements,1,Print,shell_torso_flank_R.stl,R11/Print/03_chest/shell_torso_flank_R.stl
+Palm,1,Print,10_twin_servo_palm.stl,R11/Print/04_palm/10_twin_servo_palm.stl
+Large,1,Print,Large_L_TPU_pad.stl,R11/Print/04_palm/Large_L_TPU_pad.stl
+Large,1,Print,Large_L_button.stl,R11/Print/04_palm/Large_L_button.stl
+Large,1,Print,Large_L_carrier.stl,R11/Print/04_palm/Large_L_carrier.stl
+Large,1,Print,Large_R_TPU_pad.stl,R11/Print/04_palm/Large_R_TPU_pad.stl
+Large,1,Print,Large_R_button.stl,R11/Print/04_palm/Large_R_button.stl
+Large,1,Print,Large_R_carrier.stl,R11/Print/04_palm/Large_R_carrier.stl
+Large,2,Print,Large_drive_link_x2.stl,R11/Print/04_palm/Large_drive_link_x2.stl
+Large,2,Print,Large_follow_link_x2.stl,R11/Print/04_palm/Large_follow_link_x2.stl
+Medium,1,Print,Medium_L_TPU_pad.stl,R11/Print/04_palm/Medium_L_TPU_pad.stl
+Medium,1,Print,Medium_L_button.stl,R11/Print/04_palm/Medium_L_button.stl
+Medium,1,Print,Medium_L_carrier.stl,R11/Print/04_palm/Medium_L_carrier.stl
+Medium,1,Print,Medium_R_TPU_pad.stl,R11/Print/04_palm/Medium_R_TPU_pad.stl
+Medium,1,Print,Medium_R_button.stl,R11/Print/04_palm/Medium_R_button.stl
+Medium,1,Print,Medium_R_carrier.stl,R11/Print/04_palm/Medium_R_carrier.stl
+Medium,2,Print,Medium_drive_link_x2.stl,R11/Print/04_palm/Medium_drive_link_x2.stl
+Medium,2,Print,Medium_follow_link_x2.stl,R11/Print/04_palm/Medium_follow_link_x2.stl
+Small,1,Print,Small_L_TPU_pad.stl,R11/Print/04_palm/Small_L_TPU_pad.stl
+Small,1,Print,Small_L_button.stl,R11/Print/04_palm/Small_L_button.stl
+Small,1,Print,Small_L_carrier.stl,R11/Print/04_palm/Small_L_carrier.stl
+Small,1,Print,Small_R_TPU_pad.stl,R11/Print/04_palm/Small_R_TPU_pad.stl
+Small,1,Print,Small_R_button.stl,R11/Print/04_palm/Small_R_button.stl
+Small,1,Print,Small_R_carrier.stl,R11/Print/04_palm/Small_R_carrier.stl
+Small,2,Print,Small_drive_link_x2.stl,R11/Print/04_palm/Small_drive_link_x2.stl
+Small,2,Print,Small_follow_link_x2.stl,R11/Print/04_palm/Small_follow_link_x2.stl
+Camera,1,Print,CAM_14_20_deck.stl,R11/Print/05_tools/CAM_14_20_deck.stl
+Camera,1,Print,CAM_rubber.stl,R11/Print/05_tools/CAM_rubber.stl
+Phone,1,Print,MAG_puck_carrier.stl,R11/Print/05_tools/MAG_puck_carrier.stl
+Tablet,1,Print,PAD_base_clip.stl,R11/Print/05_tools/PAD_base_clip.stl
+Tablet,1,Print,PAD_base_liner.stl,R11/Print/05_tools/PAD_base_liner.stl
+Tablet,1,Print,PAD_cap_clip.stl,R11/Print/05_tools/PAD_cap_clip.stl
+Tablet,1,Print,PAD_cap_liner.stl,R11/Print/05_tools/PAD_cap_liner.stl
+Tablet,1,Print,PAD_socket.stl,R11/Print/05_tools/PAD_socket.stl
+Gauges,1,Print,Clocking_bridge.stl,R11/Print/06_precision/Clocking_bridge.stl
+Gauges,1,Print,Horn_check.stl,R11/Print/06_precision/Horn_check.stl
+Gauges,1,Print,Servo_ear_check.stl,R11/Print/06_precision/Servo_ear_check.stl
+Arm stock,1,Plate,Q_15_bridge • 4.75 mm 6061-T6,R11/Metal/Q_15_bridge_4.75mm.dxf
+Arm stock,1,Plate,Q_16_understrap • 4.75 mm 6061-T6,R11/Metal/Q_16_understrap_4.75mm.dxf
+Arm stock,1,Plate,01_reaction • 4.75 mm 6061-T6,R11/Metal/01_reaction_4.75mm.dxf
+Arm stock,1,Plate,02_keel • 4.75 mm 6061-T6,R11/Metal/02_keel_4.75mm.dxf
+Arm stock,1,Plate,05_index • 4.75 mm 6061-T6,R11/Metal/05_index_4.75mm.dxf
+Arm stock,1,Plate,06_humerus • 4.75 mm 6061-T6,R11/Metal/06_humerus_4.75mm.dxf
+Arm stock,1,Plate,07_elbow_ring_1 • 4.75 mm 6061-T6,R11/Metal/07_elbow_ring_1_4.75mm.dxf
+Arm stock,1,Plate,07_elbow_ring_2 • 4.75 mm 6061-T6,R11/Metal/07_elbow_ring_2_4.75mm.dxf
+Arm stock,1,Plate,08_forearm • 4.75 mm 6061-T6,R11/Metal/08_forearm_4.75mm.dxf
+Arm stock,1,Plate,09_wrist_land • 4.75 mm 6061-T6,R11/Metal/09_wrist_land_4.75mm.dxf
+Hook stock,1,Plate,HOOK_frame • 4.75 mm 6061-T6,R11/Metal/HOOK_frame_4.75mm.dxf
+Hook stock,1,Plate,HOOK_keeper • 4.75 mm 6061-T6,R11/Metal/HOOK_keeper_4.75mm.dxf
+Arm,4,Screw,M5 x 25 button • Q_anchor,R11/Metal/Fasteners.csv
+Arm,2,Screw,M5 x 14 button • Q_foot,R11/Metal/Fasteners.csv
+Arm,4,Screw,M5 x 25 button • A_keel,R11/Metal/Fasteners.csv
+Arm,10,Screw,M4 x 10 button • B_stator,R11/Metal/Fasteners.csv
+Arm,2,Screw,M5 x 14 button • C_angle,R11/Metal/Fasteners.csv
+Arm,9,Screw,M5 x 14 socket • D_shoulder,R11/Metal/Fasteners.csv
+Arm,8,Screw,M3 x 12 button • E_elbow_case,R11/Metal/Fasteners.csv
+Arm,6,Screw,M4 x 18 button • F_elbow,R11/Metal/Fasteners.csv
+Arm,4,Screw,M3 x 8 button • G_wrist_case,R11/Metal/Fasteners.csv
+Arm,6,Screw,M3 x 8 button • H_wrist,R11/Metal/Fasteners.csv
+Arm,1,Screw,M4 x 8 button • S_lug_bolt,R11/Metal/Fasteners.csv
+Camera,2,Screw,M4 x 12 button • K_change,R11/Metal/Camera_screws.csv
+Hook,2,Screw,M4 x 14 button • HOOK_Q,R11/Metal/Hook_screws.csv
+Hook,2,Screw,M3 x 14 button • HOOK_bar,R11/Metal/Hook_screws.csv
+Large,2,Screw,M4 x 12 button • K_change,R11/Metal/Large_screws.csv
+Large,2,Screw,M3 x 7 button • L_horn_M3,R11/Metal/Large_screws.csv
+Large,1,Screw,M3 x 30 button • L_idler,R11/Metal/Large_screws.csv
+Large,2,Screw,M3 x 7 button • R_horn_M3,R11/Metal/Large_screws.csv
+Large,1,Screw,M3 x 30 button • R_idler,R11/Metal/Large_screws.csv
+Large,1,Screw,M3 x 14 button • Large_L-18_pivot,R11/Metal/Large_screws.csv
+Large,1,Screw,M3 x 14 button • Large_L-42_pivot,R11/Metal/Large_screws.csv
+Large,1,Screw,M3 x 14 button • Large_R18_pivot,R11/Metal/Large_screws.csv
+Large,1,Screw,M3 x 14 button • Large_R42_pivot,R11/Metal/Large_screws.csv
+Medium,2,Screw,M4 x 12 button • K_change,R11/Metal/Medium_screws.csv
+Medium,2,Screw,M3 x 7 button • L_horn_M3,R11/Metal/Medium_screws.csv
+Medium,1,Screw,M3 x 30 button • L_idler,R11/Metal/Medium_screws.csv
+Medium,2,Screw,M3 x 7 button • R_horn_M3,R11/Metal/Medium_screws.csv
+Medium,1,Screw,M3 x 30 button • R_idler,R11/Metal/Medium_screws.csv
+Medium,1,Screw,M3 x 14 button • Medium_L-18_pivot,R11/Metal/Medium_screws.csv
+Medium,1,Screw,M3 x 14 button • Medium_L-42_pivot,R11/Metal/Medium_screws.csv
+Medium,1,Screw,M3 x 14 button • Medium_R18_pivot,R11/Metal/Medium_screws.csv
+Medium,1,Screw,M3 x 14 button • Medium_R42_pivot,R11/Metal/Medium_screws.csv
+Phone,2,Screw,M4 x 12 button • K_change,R11/Metal/Phone_screws.csv
+Small,2,Screw,M4 x 12 button • K_change,R11/Metal/Small_screws.csv
+Small,2,Screw,M3 x 7 button • L_horn_M3,R11/Metal/Small_screws.csv
+Small,1,Screw,M3 x 30 button • L_idler,R11/Metal/Small_screws.csv
+Small,2,Screw,M3 x 7 button • R_horn_M3,R11/Metal/Small_screws.csv
+Small,1,Screw,M3 x 30 button • R_idler,R11/Metal/Small_screws.csv
+Small,1,Screw,M3 x 14 button • Small_L-18_pivot,R11/Metal/Small_screws.csv
+Small,1,Screw,M3 x 14 button • Small_L-42_pivot,R11/Metal/Small_screws.csv
+Small,1,Screw,M3 x 14 button • Small_R18_pivot,R11/Metal/Small_screws.csv
+Small,1,Screw,M3 x 14 button • Small_R42_pivot,R11/Metal/Small_screws.csv
+Tablet,2,Screw,M4 x 12 button • K_change,R11/Metal/Tablet_screws.csv
+Tablet,2,Screw,M4 x 35 button • PAD_saddle,R11/Metal/Tablet_screws.csv
+Tablet,2,Screw,M4 x 35 button • PAD_base,R11/Metal/Tablet_screws.csv
+Tablet,2,Screw,M4 x 35 button • PAD_cap,R11/Metal/Tablet_screws.csv
+Arm,12,Hardware,"M5 nuts for Q anchors, Q foot, A keel, C angle",R11/Metal/README.md
+Arm,1,Hardware,Retained wrist locator Ø4 × 9 mm,R11/Metal/README.md
+Arm stock,1,Hardware,RobStride RS04 shoulder 9:1,R11/Metal/README.md
+Arm stock,1,Hardware,RobStride RS06 elbow 9:1,R11/Metal/README.md
+Arm stock,1,Hardware,RobStride RS00 wrist 10:1,R11/Metal/README.md
+Arm stock,1,Hardware,"04 angle 1 × 1 × 1/8 in aluminum, length 72 mm",R11/Metal/README.md
+Arm stock,4,Hardware,03 column 10 long × 10 OD × 5.4 ID mm,R11/Metal/README.md
+Arm stock,4,Hardware,Q sleeve 8.4 long × 8 OD × 5.7 ID mm,R11/Metal/README.md
+Arm stand-ins,2,Hardware,M4 × 50 button-head pivots for shoulder and wrist,R11/Print/README.md
+Arm stand-ins,1,Hardware,M4 × 45 button-head elbow pivot,R11/Print/README.md
+Arm stand-ins,3,Hardware,M4 pivot nuts,R11/Print/README.md
+Jaw stand-ins,2,Hardware,M3 × 10 disc pivots for MG996R mock pair,R11/Print/README.md
+Palm,2,Hardware,"M4 inserts, 6 long × 6 OD mm",R11/Metal/README.md
+Palm,8,Hardware,M2 × 6 with 4 mm inserts for servo ears,R11/Metal/README.md
+Palm,4,Hardware,M2 × 6 with 4 mm inserts for camera board,R11/Metal/README.md
+Palm,2,Hardware,Follower sleeves 4.4 OD × 3.1 ID × 25.35 long mm,R11/Metal/README.md
+Palm,4,Hardware,Carrier sleeves 4.4 OD × 3.1 ID × 5.30 long mm,R11/Metal/README.md
+Palm,6,Hardware,M3 retained pivot nuts,R11/Metal/README.md
+Palm equipment,2,Hardware,Tower Pro MG996R 180° positional,R11/Metal/README.md
+Palm equipment,2,Hardware,"Disc horn and supplied retaining screw, verify spline",R11/Metal/README.md
+Palm equipment,1,Hardware,ELP IMX415 38 mm camera board or dimensional dummy,R11/Metal/README.md
+Palm equipment,2,Hardware,FSR 400 Short with readout or dummy film for fit,R11/Metal/README.md
+Phone,2,Hardware,M4 inserts 6 long × 6 OD mm in carrier,R11/Metal/README.md
+Tablet,2,Hardware,M4 inserts 6 long × 6 OD mm in carrier,R11/Metal/README.md
+Camera,2,Hardware,M4 inserts 6 long × 6 OD mm in carrier,R11/Metal/README.md
+Phone,1,Hardware,A2140 puck or 55.9 × 5.3 mm dummy,R11/Metal/README.md
+Phone,1,Hardware,Case tether and loop,R11/Metal/README.md
+Phone,1,Hardware,Removable retention layer,R11/Metal/README.md
+Tablet,1,Hardware,20 × 20 × 1.5 mm aluminum tube cut to 890.93 mm,R11/Metal/README.md
+Tablet,6,Hardware,M4 nuts for tube,R11/Metal/README.md
+Tablet,1,Hardware,Strap and independent tether,R11/Metal/README.md
+Tablet,1,Hardware,247.6 × 178.5 × 6.1 mm inert gauge,R11/Metal/README.md
+Camera,1,Hardware,"1/4-20 UNC screw, 12 mm nominal under head",R11/Metal/README.md
+Camera,1,Hardware,Independent strap,R11/Metal/README.md
+Hook,2,Hardware,M4 nuts,R11/Metal/README.md
+Hook,2,Hardware,M3 nuts,R11/Metal/README.md
+Hook,1,Hardware,Ø8 mm gauge bar,R11/Metal/README.md
+Position reference,3,Hardware,"Ø4 × 2 mm magnetic targets for 06, 08, 09",R11/control/README.md
+Position reference,3,Hardware,"Fixed Hall pickup envelopes, exact sensor TBD",R11/control/README.md

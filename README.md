@@ -1,15 +1,31 @@
-# T0-T0 2
+# T0-T0 2 • Folding arm and interchangeable tools
 
-A folding robot arm with interchangeable hands, a retractable body mechanism and a set of bench tools. **R11 is the current unpowered fit prototype.** Use the printable motor stand-ins and support the assembly on a bench. The design has no rated payload or physical motion qualification.
+R11 folds a three-joint arm into the robot's chest. One palm accepts three sizes of parallel jaws. The same wrist can carry a phone, camera, tablet mast or hook prototype.
 
-![R11 robot assembly](R11/review/robot.png)
+[![CAD rendering of T0-T0 2 with the chest open and large jaws deployed](R11/review/robot.png)](previews/T0-T0-2.stl)
 
-## Explore the current build
+**[Rotate the full robot](previews/T0-T0-2.stl) · [Build guide](BUILD.md) · [Parts list](BOM.csv) · [Download the interactive viewer](https://raw.githubusercontent.com/dekayrekords-oss/T0-T0-2/main/R11/Toto.html)**
 
-1. [Download the offline 3D viewer](R11/Toto.html) and open the saved HTML file in a browser. It contains the assembly geometry. GitHub's code preview does not run it.
-2. Review the [R11 build guide](R11/README.md), [hardware and cost notes](R11/Metal/README.md), [plate list](R11/Metal/Plates.csv) and [fasteners](R11/Metal/Fasteners.csv). Each tool has a separate screw list in [Metal](R11/Metal/).
-3. Start with the [fit checks and print order](R11/Print/README.md). All 67 entries in the [print index](R11/Print/Index.csv) are included. Their quantities total 81 pieces across the available configurations. Choose the tool you are building before buying hardware or printing.
-4. Open the [STEP assemblies](R11/CAD/Assemblies/), [component geometry](R11/CAD/parts/), [fabrication drawings](R11/Metal/) and [calibration targets](R11/control/).
+| [Deployed arm in 3D](previews/Arm.stl) | [Folded in the chest in 3D](previews/Folded.stl) |
+| :---: | :---: |
+| [![Arm with large parallel jaws](R11/review/arm.png)](previews/Arm.stl) | [![Large hand folded against the arm](R11/review/fold.png)](previews/Folded.stl) |
+
+Click a picture to rotate a reduced assembly on GitHub. For the moving model, save the viewer as an HTML file and open it locally. Use the tool selector and drag the slider to inspect a position. All pictures are CAD renders.
+
+## Build one configuration
+
+Start with the [supported dry fit](BUILD.md). One large-hand bench set uses **31 distinct files and 41 printed pieces** before gauges and chest parts. Select just one jaw size and check the mating parts before ordering hardware.
+
+[![Three matched pairs of jaws for the common palm](R11/review/line.png)](R11/Print/04_palm/)
+
+| Task | Files |
+| --- | --- |
+| Prepare prints | [Selection totals](PRINT_GROUPS.csv) · [Print index](R11/Print/Index.csv) · [Assembly steps](R11/Print/README.md) |
+| Fit the donor | [264 body references](BODY_INDEX.csv) · [Seven R11 replacements](R11/Print/03_chest/) · [Clearance study](R11/review/Clearance.txt) |
+| Inspect dimensions | [STEP assemblies](R11/CAD/Assemblies/) · [Metal profiles](R11/Metal/Plates.csv) · [Fasteners](R11/Metal/Fasteners.csv) · [Hardware details](R11/Metal/README.md) |
+| Compare tools | [Hand](R11/review/hand.png) · [Phone](R11/review/phone.png) · [Camera](R11/review/camera.png) · [Tablet](R11/review/tablet.png) · [Hook](R11/review/hook.png) |
+
+**Unpowered fit prototype.** Use the individual print files for fabrication. The arm locks, electrical system and load capacity still need engineering and physical verification. See the [R11 design notes](R11/README.md) for the scope of the available evidence.
 
 ## Software
 
